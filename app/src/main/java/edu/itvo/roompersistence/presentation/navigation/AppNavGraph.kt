@@ -9,9 +9,9 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import edu.itvo.roompersistence.presentation.player.screen.AddPlayerScreen
-import edu.itvo.roompersistence.presentation.player.screen.AddStadiumScreen
+import edu.itvo.roompersistence.presentation.Stadium.screen.AddStadiumScreen
 import edu.itvo.roompersistence.presentation.player.screen.PlayerListScreen
-import edu.itvo.roompersistence.presentation.player.screen.StadiumListScreen
+import edu.itvo.roompersistence.presentation.Stadium.screen.StadiumListScreen
 
 @RequiresApi(Build.VERSION_CODES.O)
 @Composable

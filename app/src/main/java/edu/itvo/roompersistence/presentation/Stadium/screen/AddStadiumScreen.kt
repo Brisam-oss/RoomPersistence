@@ -1,4 +1,4 @@
-package edu.itvo.roompersistence.presentation.player.screen
+package edu.itvo.roompersistence.presentation.Stadium.screen
 
 import android.Manifest
 import android.net.Uri
@@ -50,9 +50,9 @@ import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import coil.compose.AsyncImage
 import edu.itvo.roompersistence.core.createImageUri
 import edu.itvo.roompersistence.presentation.core.components.BaseCard
-import edu.itvo.roompersistence.presentation.player.event.AddStadiumEvent
-import edu.itvo.roompersistence.presentation.player.event.AddStadiumUiEvent
-import edu.itvo.roompersistence.presentation.player.viewmodel.AddStadiumViewModel
+import edu.itvo.roompersistence.presentation.Stadium.event.AddStadiumEvent
+import edu.itvo.roompersistence.presentation.Stadium.event.AddStadiumUiEvent
+import edu.itvo.roompersistence.presentation.Stadium.viewmodel.AddStadiumViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

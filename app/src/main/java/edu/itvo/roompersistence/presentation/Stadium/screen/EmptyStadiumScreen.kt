@@ -1,4 +1,4 @@
-package edu.itvo.roompersistence.presentation.player.screen
+package edu.itvo.roompersistence.presentation.Stadium.screen
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column

@@ -1,13 +1,13 @@
-package edu.itvo.roompersistence.presentation.player.viewmodel
+package edu.itvo.roompersistence.presentation.Stadium.viewmodel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import dagger.hilt.android.lifecycle.HiltViewModel
 import edu.itvo.roompersistence.domain.model.Stadium
 import edu.itvo.roompersistence.domain.usecase.StadiumUseCases
-import edu.itvo.roompersistence.presentation.player.event.AddStadiumEvent
-import edu.itvo.roompersistence.presentation.player.event.AddStadiumUiEvent
-import edu.itvo.roompersistence.presentation.player.state.AddStadiumUiState
+import edu.itvo.roompersistence.presentation.Stadium.event.AddStadiumEvent
+import edu.itvo.roompersistence.presentation.Stadium.event.AddStadiumUiEvent
+import edu.itvo.roompersistence.presentation.Stadium.state.AddStadiumUiState
 import kotlinx.coroutines.channels.Channel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow

@@ -1,4 +1,4 @@
-package edu.itvo.roompersistence.presentation.player.event
+package edu.itvo.roompersistence.presentation.Stadium.event
 
 interface AddStadiumUiEvent {
     data class ShowSnackbar(

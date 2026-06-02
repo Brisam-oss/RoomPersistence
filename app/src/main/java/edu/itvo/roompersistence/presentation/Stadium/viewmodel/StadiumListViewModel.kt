@@ -1,12 +1,12 @@
-package edu.itvo.roompersistence.presentation.player.viewmodel
+package edu.itvo.roompersistence.presentation.Stadium.viewmodel
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
 import dagger.hilt.android.lifecycle.HiltViewModel
 import edu.itvo.roompersistence.domain.model.Stadium
 import edu.itvo.roompersistence.domain.usecase.StadiumUseCases
-import edu.itvo.roompersistence.presentation.player.event.StadiumListEvent
-import edu.itvo.roompersistence.presentation.player.state.StadiumListUiState
+import edu.itvo.roompersistence.presentation.Stadium.event.StadiumListEvent
+import edu.itvo.roompersistence.presentation.Stadium.state.StadiumListUiState
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow
 import kotlinx.coroutines.flow.launchIn
@@ -30,12 +30,6 @@ class StadiumListViewModel @Inject constructor(
         observeStadiums()
     }
 
-    /*
-    =========================================
-    EVENTS
-    =========================================
-     */
-
     fun onEvent(event: StadiumListEvent) {
 
         when (event) {
@@ -46,11 +40,6 @@ class StadiumListViewModel @Inject constructor(
         }
     }
 
-    /*
-    =========================================
-    OBSERVE STADIUMS
-    =========================================
-     */
 
     private fun observeStadiums() {
 
@@ -64,12 +53,6 @@ class StadiumListViewModel @Inject constructor(
             }
             .launchIn(viewModelScope)
     }
-
-    /*
-    =========================================
-    DELETE STADIUM
-    =========================================
-     */
 
     private fun deleteStadium(stadium: Stadium) {
 

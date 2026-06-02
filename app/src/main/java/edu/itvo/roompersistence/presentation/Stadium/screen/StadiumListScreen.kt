@@ -1,4 +1,4 @@
-package edu.itvo.roompersistence.presentation.player.screen
+package edu.itvo.roompersistence.presentation.Stadium.screen
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.PaddingValues
@@ -17,9 +17,9 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
-import edu.itvo.roompersistence.presentation.player.components.StadiumItem
-import edu.itvo.roompersistence.presentation.player.event.StadiumListEvent
-import edu.itvo.roompersistence.presentation.player.viewmodel.StadiumListViewModel
+import edu.itvo.roompersistence.presentation.Stadium.components.StadiumItem
+import edu.itvo.roompersistence.presentation.Stadium.event.StadiumListEvent
+import edu.itvo.roompersistence.presentation.Stadium.viewmodel.StadiumListViewModel
 
 @Composable
 fun StadiumListScreen(

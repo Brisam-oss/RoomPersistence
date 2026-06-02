@@ -1,4 +1,4 @@
-package edu.itvo.roompersistence.presentation.player.components
+package edu.itvo.roompersistence.presentation.Stadium.components
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -39,74 +39,63 @@ fun StadiumItem(
     BaseCard {
 
         Column(
-            modifier = Modifier.padding(16.dp)
+            modifier = Modifier.Companion.padding(16.dp)
         ) {
 
             Row(
-                modifier = Modifier.fillMaxWidth(),
-                verticalAlignment = Alignment.CenterVertically,
+                modifier = Modifier.Companion.fillMaxWidth(),
+                verticalAlignment = Alignment.Companion.CenterVertically,
                 horizontalArrangement = Arrangement.spacedBy(16.dp)
             ) {
 
-                /*
-                =========================================
-                PHOTO
-                =========================================
-                 */
 
                 if (stadium.photo != null) {
 
                     AsyncImage(
                         model = stadium.photo,
                         contentDescription = stadium.name,
-                        modifier = Modifier
+                        modifier = Modifier.Companion
                             .size(96.dp)
                             .clip(RoundedCornerShape(16.dp)),
-                        contentScale = ContentScale.Crop
+                        contentScale = ContentScale.Companion.Crop
                     )
 
                 } else {
 
                     Box(
-                        modifier = Modifier.size(96.dp),
-                        contentAlignment = Alignment.Center
+                        modifier = Modifier.Companion.size(96.dp),
+                        contentAlignment = Alignment.Companion.Center
                     ) {
 
                         Icon(
                             imageVector = Icons.Default.Stadium,
                             contentDescription = null,
-                            modifier = Modifier.size(48.dp)
+                            modifier = Modifier.Companion.size(48.dp)
                         )
                     }
                 }
 
-                /*
-                =========================================
-                STADIUM INFO
-                =========================================
-                 */
-
                 Column(
-                    modifier = Modifier.weight(1f),
+                    modifier = Modifier.Companion.weight(1f),
                     verticalArrangement = Arrangement.spacedBy(4.dp)
                 ) {
 
                     Text(
                         text = stadium.name,
                         style = MaterialTheme.typography.titleMedium,
-                        fontWeight = FontWeight.Bold,
+                        fontWeight = FontWeight.Companion.Bold,
                         maxLines = 1,
-                        overflow = TextOverflow.Ellipsis
+                        overflow = TextOverflow.Companion.Ellipsis
                     )
 
-                    Spacer(modifier = Modifier.height(4.dp))
+                    Spacer(modifier = Modifier.Companion.height(4.dp))
 
                     Text(
                         text = stadium.city,
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.primary,
                         maxLines = 1,
-                        overflow = TextOverflow.Ellipsis
+                        overflow = TextOverflow.Companion.Ellipsis
                     )
 
                     Text(
@@ -121,18 +110,12 @@ fun StadiumItem(
                 }
             }
 
-            Spacer(modifier = Modifier.height(12.dp))
+            Spacer(modifier = Modifier.Companion.height(12.dp))
 
             HorizontalDivider()
 
-            /*
-            =========================================
-            ACTIONS
-            =========================================
-             */
-
             Row(
-                modifier = Modifier.fillMaxWidth(),
+                modifier = Modifier.Companion.fillMaxWidth(),
                 horizontalArrangement = Arrangement.End
             ) {
 

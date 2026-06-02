@@ -1,4 +1,4 @@
-package edu.itvo.roompersistence.presentation.player.state
+package edu.itvo.roompersistence.presentation.Stadium.state
 
 import edu.itvo.roompersistence.domain.model.Stadium
 
